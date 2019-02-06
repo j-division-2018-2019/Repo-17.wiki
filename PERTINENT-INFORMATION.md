@@ -1,6 +1,11 @@
-# GATHERING PERTINENT INFORMATION
+# Sorting Machine
+## first to introduce Sensor Based machine
+Sensor-based sorting has been introduced by Wotruba and Harbeck as an umbrella term for all applications where particles are singularly detected by a sensor technique and then rejected by an amplified mechanical, hydraulic or pneumatic process.
+
 ## Need for Sorting Machine
- Sorting helps to maximise the probability of Occurrence. But all the techniques used today involve an element of hand-sorting by humans . By the development of the technology this work is replaced by the machinery products. 
+ Sorting helps to maximise the probability of Occurrence. But all the techniques used today involve an element of hand-sorting by humans . By the development of the technology this work is replaced by the machinery products.
+## Purpose of Sorting Machine
+Colour sorters or color sorters (digital sorters or electronic colour sorters) are machines that are used on the production lines in bulk food processing and other industries. They separate items by their colours, detecting the colours of things that pass before them, and using mechanical or pneumatic ejection devices to divert items whose colours do not fall within the acceptable range or which are desired to form a separate group from the rest .
 
 ## Existing Solutions
     the sorting machines are used widely in many fields .
