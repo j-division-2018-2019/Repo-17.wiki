@@ -19,6 +19,8 @@ Colour sorters or color sorters (digital sorters or electronic colour sorters) a
 2 .![Sorting Machine in DumpYard](https://bestonsortingmachine.com/wp-content/uploads/2017/07/Plastic-Waste-1.jpg)
 3 .![Coffee sorting machine](https://i.ytimg.com/vi/wN1Lh_LUmp4/maxresdefault.jpg)
 4 . ![Sorting macchine in Agricultural field](http://www.freshplaza.com/2018/0307/raytec.jpg)
+### **Some webpages regarding the project**
+1. https://github.com/j-division-2018-2019/Repo-17/wiki/PERTINENT-INFORMATION
 ### Components and Sub-Components for Prototype.
 1.Arduino Mega/Uno.
 ![](https://images-na.ssl-images-amazon.com/images/I/51Zn%2B1GpmnL.jpg)
@@ -37,7 +39,7 @@ Colour sorters or color sorters (digital sorters or electronic colour sorters) a
 SI NO.|Electronic|Mechanical|Mechanism|Links
 -|-|-|-|-|
 1.|Colour Sensor|Cardboard|The sensor will detect the colour|
-
+|||||
 2.|Stepper motor|Container to store unsorted object|It moves at small angles which helps in sorting the object|
 |||||
 3.|Arduino nano|plastic cups to store sorted object|It command the stepper motor once the object passes through the sensor|
@@ -46,3 +48,5 @@ SI NO.|Electronic|Mechanical|Mechanism|Links
 ### Direct Solutions for our need statement.
 1.[Gems Sorting Machine](https://www.youtube.com/watch?v=4DbrWAGDADs)
 2.[Block Colour Sorting Machine](https://www.youtube.com/watch?v=hBuKIPP8daM)
+### Estimated cost
+The estimated cost of the project is Rs 4500
