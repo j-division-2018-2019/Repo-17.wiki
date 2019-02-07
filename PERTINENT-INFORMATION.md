@@ -37,12 +37,12 @@ Colour sorters or color sorters (digital sorters or electronic colour sorters) a
 SI NO.|Electronic|Mechanical|Mechanism|Links
 -|-|-|-|-|
 1.|Colour Sensor|Cardboard|The sensor will detect the colour|
+
+2.|Stepper motor|Container to store unsorted object|It moves at small angles which helps in sorting the object|
 |||||
-2.|Stepper motor||It moves at small angles which helps in sorting the object|
+3.|Arduino nano|plastic cups to store sorted object|It command the stepper motor once the object passes through the sensor|
 |||||
-3.|Arduino nano||It command the stepper motor once the object passes through the sensor|
-|||||
-4.|Battery||it provides the supply to the sensor,arduino and other parts of the project|
+4.|Battery|A slant sheet made of cardboard through which the object will fall in the cup|it provides the supply to the sensor,arduino and other parts of the project|
 ### Direct Solutions for our need statement.
 1.[Gems Sorting Machine](https://www.youtube.com/watch?v=4DbrWAGDADs)
 2.[Block Colour Sorting Machine](https://www.youtube.com/watch?v=hBuKIPP8daM)
