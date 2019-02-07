@@ -33,6 +33,16 @@ Colour sorters or color sorters (digital sorters or electronic colour sorters) a
 6.Breadboard 440 pts
 ![](http://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Electronics-White-Breadboard.jpg/440px-Electronics-White-Breadboard.jpg)
  etc.
+### Differentiating components as electrical and mechanical
+SI NO.|Electronic|Mechanical|Mechanism|Links
+-|-|-|-|-|
+1.|Colour Sensor|Cardboard|The sensor will detect the colour|
+|||||
+2.|Stepper motor||It moves at small angles which helps in sorting the object|
+|||||
+3.|Arduino nano||It command the stepper motor once the object passes through the sensor|
+|||||
+4.|Battery||it provides the supply to the sensor,arduino and other parts of the project|
 ### Direct Solutions for our need statement.
 1.[Gems Sorting Machine](https://www.youtube.com/watch?v=4DbrWAGDADs)
 2.[Block Colour Sorting Machine](https://www.youtube.com/watch?v=hBuKIPP8daM)
