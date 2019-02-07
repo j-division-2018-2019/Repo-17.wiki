@@ -5,32 +5,20 @@
 
 3.User:Madhu A.
 
-|Questions such as | This Question Helps the Designer to|
-|-|-|
-|1.How do you want to sort? |Establish clients objective|
-|A. To sort objects based on colors|
-|2.what is your cost estimation for machine?| clients objective|
-|A. Nearly 4,500/- |
-|3.what age people are going to use this machine?|clients objective|
-|A. This machine can be handeled by the age group of 18 & above.|
-|4.What mode of operation do you prefer?|clients objective|
-|A.I prefer semi-automated machine|
-|5.Whether it should work on battery or AC source?|clients objective|
-|A.It should work on battery|
-|6. should it be portable?|clients objective|
-|A.may or may not be|
-|7.What should be the size of the machine?|Constraints|
-|A.It should be of 4*6 ft|
-|8.What should be th eheight of the machine?|Constraints|
-|A.2*1/2 ft.|
-|9.Whether it should be rotatable?|Constraints|
-|A.Yes 360 degree |
-|10.What should be it's storage capacity?|Constraints|
-|A.It should store upto 250 grams |
-|11.How it should sort ?| Fuction |
-|A.It should sort based on colors|
-|12.What kind of object it should sort?|Function|
-|A.it should sort beans , gems , balls , boxes etc|
+|Questions such as |Answers | This Question Helps the Designer to|
+|-|-|-|
+|1.How do you want to sort? | To sort objects based on colors | objective|
+|2.what is your cost estimation for machine?| Nearly 4,500/- | clients objective|
+|3.what age people are going to use this machine?| This machine can be handeled by the age group of 18 & above.|clients objective|
+|4.What mode of operation do you prefer?| I prefer semi-automated machine|clients objective|
+|5. should it be portable?| may or may not be|clients objective|
+|6.What should be the size of the machine?| It should be of 4*6 ft|Constraints|
+|7.What should be th eheight of the machine?| 2*1/2 ft.|Constraints|
+|8.Whether it should be rotatable?| Yes 360 degree |Constraints|
+|9.What should be it's storage capacity?| It should store upto 250 grams |Constraints|
+|10.How it should sort ?|It should sort based on colors| Fuction |
+|11.What kind of object it should sort?| |Function|
+
 
 
 ## LIST 0F OBJECTIVES 1.1
@@ -48,19 +36,19 @@
 To build a sorting machine such a way that it should be of less cost,it should work on battery,its efficiency must be average,it should sort objects based on colors.
 
 ### 1.1.1 Prioritize the definition design objecttives
-|goals |Accuracy | Speed | Battery | cost | score |
+|goals |Stability | Accuracy | Working Time | cost | score |
 |-|-|-|-|-|-|
-|Accuracy|***|1|1|0|2|
-|Speed|1|***|1|1|3|
-|Battery|1|1|***|0|2|
+|Stability|***|1|1|0|2|
+|Accuracy|1|***|1|1|3|
+|Working Time|1|1|***|0|2|
 |Cost|0|1|0|***|1|
 
 ### Rank wise chart
 |Ranking|
 |-|
-|1.speed|
-|2.accuracy|
-|3.Battery|
+|1.accuracy|
+|2.stability|
+|3.Working time |
 |4.Cost|
 
 ## List of Constraints 1.2 :
