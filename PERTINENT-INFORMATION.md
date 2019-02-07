@@ -20,7 +20,11 @@ Colour sorters or color sorters (digital sorters or electronic colour sorters) a
 3 .![Coffee sorting machine](https://i.ytimg.com/vi/wN1Lh_LUmp4/maxresdefault.jpg)
 4 . ![Sorting macchine in Agricultural field](http://www.freshplaza.com/2018/0307/raytec.jpg)
 ### **Some webpages regarding the project**
-1. https://github.com/j-division-2018-2019/Repo-17/wiki/PERTINENT-INFORMATION
+1. https://howtomechatronics.com/projects/arduino-color-sorter-project/
+2. https://www.instructables.com/id/How-to-Make-Color-Shorting-Machine-Arduino-Based/
+3. https://www.mepits.com/project/274/embedded-projects/arduino-based-color-sorting-machine
+4. http://forum.arduino.cc/
+5. Youtube
 ### Components and Sub-Components for Prototype.
 1.Arduino Mega/Uno.
 ![](https://images-na.ssl-images-amazon.com/images/I/51Zn%2B1GpmnL.jpg)
@@ -42,7 +46,7 @@ SI NO.|Electronic|Mechanical|Mechanism|Links
 |||||
 2.|Stepper motor|Container to store unsorted object|It moves at small angles which helps in sorting the object|
 |||||
-3.|Arduino nano|plastic cups to store sorted object|It command the stepper motor once the object passes through the sensor|
+3.|Arduino UNO|plastic cups to store sorted object|It command the stepper motor once the object passes through the sensor|
 |||||
 4.|Battery|A slant sheet made of cardboard through which the object will fall in the cup|it provides the supply to the sensor,arduino and other parts of the project|
 ### Direct Solutions for our need statement.
