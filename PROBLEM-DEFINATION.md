@@ -1,5 +1,8 @@
 # TEMPLATE FOR PROBLEM DEFINITON
-1.designers:Kiran,Arshad,Lokesh,MdTaiyab
+1.Designers: Kiran 
+             Arshad
+             Lokesh
+             MahammadTaiyab
 
 2.Client:Madhu A.
 
@@ -9,15 +12,15 @@
 |-|-|-|
 |1.How do you want to sort? | To sort objects based on colors | objective|
 |2.what is your cost estimation for machine?| Nearly 4,500/- | clients objective|
-|3.what age people are going to use this machine?| This machine can be handeled by the age group of 18 & above.|clients objective|
+|3.what age people are going to use this machine?| This machine can be handled by the age group of 18 & above.|clients objective|
 |4.What mode of operation do you prefer?| I prefer semi-automated machine|clients objective|
 |5. should it be portable?| may or may not be|clients objective|
 |6.What should be the size of the machine?| It should be of 4*6 ft|Constraints|
-|7.What should be th eheight of the machine?| 2*1/2 ft.|Constraints|
+|7.What should be the height of the machine?| 2*1/2 ft.|Constraints|
 |8.Whether it should be rotatable?| Yes 360 degree |Constraints|
 |9.What should be it's storage capacity?| It should store upto 250 grams |Constraints|
-|10.How it should sort ?|It should sort based on colors| Fuction |
-|11.What kind of object it should sort?| |Function|
+|10.How it should sort ?|It should sort based on colors| Function |
+|11.What kind of object it should sort?| Colour Pencil |Function|
 
 
 
