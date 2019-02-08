@@ -8,6 +8,9 @@
 
 3.User:Madhu A.
 
+### Need statement:
+Sorting Machine based on colours of Objects.
+
 |Questions such as |Answers | This Question Helps the Designer to|
 |-|-|-|
 |1.How do you want to sort? | To sort objects based on colors | objective|
