@@ -31,7 +31,7 @@ Sorting Machine based on colours of Objects.
 |Objectives|
 |-|
 |1.It should be of  less cost |
-|2.It should work on battery|
+|2.It should be Portable|
 |3.The run time of machine should be in average|
 |4.It should be automated as well as manual|
 |5.It should be user friendly|
@@ -43,20 +43,24 @@ Sorting Machine based on colours of Objects.
 To build a sorting machine such a way that it should be of less cost,it should work on battery,its efficiency must be average,it should sort objects based on colors.
 
 ### 1.1.1 Prioritize the definition design objectives
-|goals |Stability | Accuracy | Working Time | cost | score |
-|-|-|-|-|-|-|
-|Stability|***|1|1|0|2|
-|Accuracy|1|***|1|1|3|
-|Working Time|1|1|***|0|2|
-|Cost|0|1|0|***|1|
+|goals |Stability | Accuracy | Safety | User friendly | portable | Automated | score |
+|-|-|-|-|-|-|-|-|
+|Stability|***|1|1|0|0|1|3|
+|Accuracy|1|***|1|1|1|0|4|
+| Safety |1|1|***|1|0|1|4|
+| User friendly|0|1|1|***|1|1|4|
+|Portable|0|1|0|1|***|0|2|
+|Automated|1|0|1|1|0|***|3|
 
 ### Rank wise chart
 |Ranking|
 |-|
 |1.accuracy|
-|2.stability|
-|3.Working time |
-|4.Cost|
+|2.safety|
+|3.User friendly|
+|4.Stability |
+|5.Automated|
+|6.portable|
 
 ## List of Constraints 1.2 :
 |constraints|
