@@ -54,10 +54,10 @@ To build a sorting machine such a way that it should be of less cost,it should w
 ## List of Constraints 1.2 :
 |constrains|
 |-|
-|1.It should cost less than 4500|
-|2.The weight of machin should not exceed 5 Kg|
+|1.It should cost less than Rs 4500|
+|2.The weight of machine should not exceed 5 Kg|
 |3.Its designing surface should be 4*6 feet |
-|4.Its heigh should be not more than 2*1/2|
+|4.Its height should be not more than 2*1/2 feet|
 |5.It should rotate 360 degree|
 |6.It must hold 250 grams of objects|
 
