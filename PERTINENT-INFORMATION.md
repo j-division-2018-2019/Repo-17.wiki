@@ -1,4 +1,4 @@
-[Picking and sorting of Machine](https://www.youtube.com/watch?v=RXjfpW50wBk)# Sorting Machine
+# Sorting Machine
 ## first to introduce Sensor Based machine
 Sensor-based sorting has been introduced by Wotruba and Harbeck as an umbrella term for all applications where particles are singularly detected by a sensor technique and then rejected by an amplified mechanical, hydraulic or pneumatic process.
 
@@ -68,7 +68,11 @@ SI NO.|Electronic|Mechanical|Mechanism|Links
 |||||
 4.|Battery|A slant sheet made of cardboard through which the object will fall in the cup|it provides the supply to the sensor,arduino and other parts of the project|
 ### Direct Solutions for our need statement.
-1.[Gems Sorting Machine](https://www.youtube.com/watch?v=4DbrWAGDADs)
+1.[Gems Sorting Machine](https://www.youtube.com/watch?v=4DbrWAGDADs)  
+
 2.[Block Colour Sorting Machine](https://www.youtube.com/watch?v=hBuKIPP8daM)
+
+3.[Picking and sorting of Machine](https://www.youtube.com/watch?v=RXjfpW50wBk)
+
 ### Estimated cost
 The estimated cost of the project is Rs 4500
