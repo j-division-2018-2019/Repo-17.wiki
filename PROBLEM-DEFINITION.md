@@ -1,4 +1,4 @@
-# TEMPLATE FOR PROBLEM DEFINITON
+# TEMPLATE FOR PROBLEM DEFINITION
 1.Designers: Kiran 
              Arshad
              Lokesh
@@ -35,10 +35,10 @@
 |6.It should be stable|
 
 
-## Problem definition1.1
+## Problem definition 1.1
 To build a sorting machine such a way that it should be of less cost,it should work on battery,its efficiency must be average,it should sort objects based on colors.
 
-### 1.1.1 Prioritize the definition design objecttives
+### 1.1.1 Prioritize the definition design objectives
 |goals |Stability | Accuracy | Working Time | cost | score |
 |-|-|-|-|-|-|
 |Stability|***|1|1|0|2|
@@ -55,7 +55,7 @@ To build a sorting machine such a way that it should be of less cost,it should w
 |4.Cost|
 
 ## List of Constraints 1.2 :
-|constrains|
+|constraints|
 |-|
 |1.It should cost less than Rs 4500|
 |2.The weight of machine should not exceed 5 Kg|
