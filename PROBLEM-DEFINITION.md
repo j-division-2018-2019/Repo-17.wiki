@@ -23,7 +23,7 @@ Sorting Machine based on colours of Objects.
 |8.Whether it should be rotatable?| Yes 360 degree |Constraints|
 |9.What should be it's storage capacity?| It should store upto 250 grams |Constraints|
 |10.How it should sort ?|It should sort based on colors| Function |
-|11.What kind of object it should sort?| Colour Pencil |Function|
+|11.What kind of object it should sort?| Coloured SOAP |Function|
 
 
 
