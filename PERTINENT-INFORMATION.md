@@ -1,4 +1,4 @@
-# Sorting Machine
+[Picking and sorting of Machine](https://www.youtube.com/watch?v=RXjfpW50wBk)# Sorting Machine
 ## first to introduce Sensor Based machine
 Sensor-based sorting has been introduced by Wotruba and Harbeck as an umbrella term for all applications where particles are singularly detected by a sensor technique and then rejected by an amplified mechanical, hydraulic or pneumatic process.
 
