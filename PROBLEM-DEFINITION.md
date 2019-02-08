@@ -33,6 +33,7 @@
 |4.It should be automated as well as manual|
 |5.It should be user friendly|
 |6.It should be stable|
+|7.It should be safe|
 
 
 ## Problem definition 1.1
@@ -72,10 +73,11 @@ To build a sorting machine such a way that it should be of less cost,it should w
 
 |Functions|
 |-|
-|1.It should Sort Objects based on colour|
-|2.It must be able to detect colour|
-|3.It should store the Sorted Objects|
-|4.It must be able work either Manual or Automatic|
+|1.It will Sort Objects based on colour|
+|2.It will be able to detect colour|
+|3.It will store the Sorted Objects|
+|4.It will be able work either Manual or Automatic|
+|5.It will notify after sorting|
  
 ## 1.3 Functions
  
