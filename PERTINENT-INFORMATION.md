@@ -11,14 +11,20 @@ Colour sorters or color sorters (digital sorters or electronic colour sorters) a
     the sorting machines are used widely in many fields .
   such examples are mentioned below:
   1. Dump yards (for sorting of Garbage).
+
+   .![Sorting Machine in DumpYard](https://bestonsortingmachine.com/wp-content/uploads/2017/07/Plastic-Waste-1.jpg)
+
   2. Industries ( for sorting of materials based on their properties, and nature).
+
+   .![machine in Industry](http://www.mssoptical.com/wp-content/uploads/2012/01/Two_CIRRUS_In_Series_Feeder_LR.jpg)
   3. Coffee estates (for sorting according to their size ).
+
+   .![Coffee sorting machine](https://i.ytimg.com/vi/wN1Lh_LUmp4/maxresdefault.jpg)
   4. Agriculture (for sorting the seeds).
+
+   . ![Sorting macchine in Agricultural field](http://www.freshplaza.com/2018/0307/raytec.jpg)
 ### Images supporting needs
-1 .![machine in Industry](http://www.mssoptical.com/wp-content/uploads/2012/01/Two_CIRRUS_In_Series_Feeder_LR.jpg)
-2 .![Sorting Machine in DumpYard](https://bestonsortingmachine.com/wp-content/uploads/2017/07/Plastic-Waste-1.jpg)
-3 .![Coffee sorting machine](https://i.ytimg.com/vi/wN1Lh_LUmp4/maxresdefault.jpg)
-4 . ![Sorting macchine in Agricultural field](http://www.freshplaza.com/2018/0307/raytec.jpg)
+
 ### **Some webpages regarding the project**
 1. https://howtomechatronics.com/projects/arduino-color-sorter-project/
 2. https://www.instructables.com/id/How-to-Make-Color-Shorting-Machine-Arduino-Based/
@@ -27,17 +33,29 @@ Colour sorters or color sorters (digital sorters or electronic colour sorters) a
 5. Youtube
 ### Components and Sub-Components for Prototype.
 1.Arduino Mega/Uno.
+
 ![](https://images-na.ssl-images-amazon.com/images/I/51Zn%2B1GpmnL.jpg)
+
 2.IR sensor .
+
 ![](https://d3b8hk1o42ev08.cloudfront.net/wp-content/uploads/2018/07/ir-sensor.jpg)
+
 3.60 or 30 RPM DC motor.
+
 ![](https://4.imimg.com/data4/FK/DS/MY-2/dc-motor-500-rpm-250x250.jpg)
+
 4.2 Channel relay
+
 ![](https://5.imimg.com/data5/NN/HY/MY-6170188/adraxx-5v-two-2-channel-relay-module-with-optocoupler-500x500.jpg)
+
 5. Potentiometer 10k.
+
 ![](http://www.ashopbd.com/wp-content/uploads/2017/04/variable-resistor-pot-rohs-volum-type-1.jpg)
+
 6.Breadboard 440 pts
+
 ![](http://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Electronics-White-Breadboard.jpg/440px-Electronics-White-Breadboard.jpg)
+
  etc.
 ### Differentiating components as electrical and mechanical
 SI NO.|Electronic|Mechanical|Mechanism|Links
