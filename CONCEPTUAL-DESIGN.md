@@ -13,7 +13,20 @@
 ### 2.Sensing
 |User Interaction|System Behaviour|
 |-|-|
-|
+|1.Give input|* Accept the input|
+| |* Analyze the input|
+### 3.Sorting
+|User Interaction|System Behaviour|
+|-|-|
+| |* Identify the shape|
+| |* Sort based on shape|
+| |* Identify the colour|
+| |* Sort based on colour|
+### 4.Dispatching
+|User Interaction|System Behaviour|
+|-|-|
+| |* Collect the sorted object| 
+| |* Notify|
 # Glass box representation:
 
 
