@@ -1,7 +1,19 @@
 # Black box representation:
 
 ![black box](https://user-images.githubusercontent.com/47129348/52953923-d4dba000-33ae-11e9-9899-d2c14bf8c3ef.png)
-# # 
+# # User Interaction-System Behaviour Table
+### 1.Input and Storage
+|User interaction|System Behaviour|
+|-|-|
+|1.Turn the machine on|* Machine turns on|
+| |* Check the availability of the object|
+|2.Placing the object|* Collect the object|
+| |* Store the object|
+| |* proceed to sort|
+### 2.Sensing
+|User Interaction|System Behaviour|
+|-|-|
+|
 # Glass box representation:
 
 
