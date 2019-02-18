@@ -18,12 +18,12 @@
 ### 3.Sorting
 |User Interaction|System Behaviour|
 |-|-|
-| |* Start the converyer belt|
-| |* Stop the converyer belt|
+| |* Start the conveyer belt|
+| |* Stop the conveyer belt|
 | |* Identify the shape|
 | |* Sort based on shape|
-| |* Start the converyer belt|
-| |* Stop the converyer belt|
+| |* Start the conveyer belt|
+| |* Stop the conveyer belt|
 | |* Identify the colour|
 | |* Sort based on colour|
 ### 4.Dispatching
