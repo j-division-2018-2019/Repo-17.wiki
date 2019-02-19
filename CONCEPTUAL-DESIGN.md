@@ -47,3 +47,12 @@
 |Controller|arduino mega|arduino nano|arduino UNO|----|
 |Sorting|Pick and place|Slider|----|----|
 |Notification|Buzzer|LED light|Digital Display|----|
+## Four conceptual Models
+### Design 1:
+![new doc 2019-02-19 08 05 20_4](https://user-images.githubusercontent.com/47129348/52986944-5a973400-341f-11e9-90b3-45d61b985d78.jpg)
+### Design 2:
+![new doc 2019-02-19 08 05 20_1](https://user-images.githubusercontent.com/47129348/52986946-5a973400-341f-11e9-997b-95864ca04f0f.jpg)
+### Design 3:
+![new doc 2019-02-19 08 05 20_2](https://user-images.githubusercontent.com/47129348/52986948-5a973400-341f-11e9-9b0d-5f65a30a0e14.jpg)
+### Design 4:
+![new doc 2019-02-19 08 05 20_3](https://user-images.githubusercontent.com/47129348/52986949-5b2fca80-341f-11e9-8fb6-cda1905b7384.jpg)
