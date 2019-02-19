@@ -41,9 +41,9 @@
 ## MORPHOLOGICAL CHART:-
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |-|-|-|-|-|
-|Activation|Wi-fi|bluetooth|wired|---|
-|Movement|Conveyer|Robotic arm|Multi-directional conveyer belt|---|
+|Activation|Wi-fi|bluetooth|wired|----|
+|Movement|Conveyer|Robotic arm|Multi-directional conveyer belt|----|
 |Sensors|Ultrasonic sensor|TCS3400|TCS3200|IR TCS34715|
 |Controller|arduino mega|arduino nano|arduino UNO|----|
-|Sorting|Pick and place|Slider|---|---|
+|Sorting|Pick and place|Slider|----|----|
 |Notification|Buzzer|LED light|Digital Display|----|
