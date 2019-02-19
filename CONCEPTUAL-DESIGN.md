@@ -35,6 +35,8 @@
 
 ![glass box](https://user-images.githubusercontent.com/47129348/52986564-f758d200-341d-11e9-8353-4856fdef494d.png)
 
+## Functional Tree:
+![function tree](https://user-images.githubusercontent.com/47129348/52986667-561e4b80-341e-11e9-9ef3-28694b1f9fdf.png)
 
 ## MORPHOLOGICAL CHART:-
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
