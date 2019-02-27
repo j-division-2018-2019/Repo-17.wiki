@@ -23,3 +23,5 @@
 |+score||20|17|0|15|
 |-score||6|6|0|10|
 |total||14|11|0|5|
+
+### The best design selected is Design 1
