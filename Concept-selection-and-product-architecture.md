@@ -25,7 +25,7 @@
 |total||14|11|0|5|
 
 ### The best design selected is Design 1
-
+![new doc 2019-02-19 08 05 20_4](https://user-images.githubusercontent.com/47129348/52986944-5a973400-341f-11e9-90b3-45d61b985d78.jpg)
 #
 |Design|Objective|Score|Justification|
 |-|-|-|-|
@@ -58,3 +58,21 @@
 || use of standard parts|7|the parts used in this design are available in market easily|
 || Attractive|4|Design is attractive as it has a robotic arm|
 || cost|-4|the cost is much high compared to Datum|
+
+## Identified Subsystems
+|Sl.No|Sub systems|
+|-|-|
+|1|Storage Unit|
+|2|Conveying Unit|
+|3|Sorting Unit|
+
+### Interaction details:
+
+**Material interaction**: Solids,liquids, and gases that flow from one subsystem to the next.
+
+**Energy interaction**: Energies that must be transmitted or shielded between sub systems.
+
+**Data interaction**: Signals(tactile, acoustic, electrical, visual, etc.) that must be processed from one subsystem to the next.
+
+**Spatial interaction**: Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the subsystems
+
