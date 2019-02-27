@@ -25,3 +25,36 @@
 |total||14|11|0|5|
 
 ### The best design selected is Design 1
+
+#
+|Design|Objective|Score|Justification|
+|-|-|-|-|
+|1| Ease of use|6|As it is fully automatic the user doesnot need to worry about the handling of the machine|
+|| Portability|-4|The design is not portable due to it stiffness|
+|| use of standard parts|14|the parts used in this design are much available in market easily|
+|| Attractive|0|both are equally good looking|
+|| cost|-2|the cost is little high compared to Datum|
+#
+|Design|Objective|Score|Justification|
+|-|-|-|-|
+|2| Ease of use|-6|the processing of this design is little complicated consumes lot of time|
+|| Portability|4|The design is compact so we can move it easily|
+|| use of standard parts|7|the parts used are also available in market|
+|| Attractive|4|design is Attractive compared to datum|
+|| cost|2|The cost of the product is less compared to datum|
+#
+|Design|Objective|Score|Justification|
+|-|-|-|-|
+|3| Ease of use|0|Datum|
+|| Portability|0|Datum|
+|| use of standard parts|0|Datum|
+|| Attractive|0|Datum|
+|| cost|0|Datum|
+#
+|Design|Objective|Score|Justification|
+|-|-|-|-|
+|4| Ease of use|-6|the design of the machine is not at all easy to use as it requires proper maintainance|
+|| Portability|4|the Arm is portable compared to Datum|
+|| use of standard parts|7|the parts used in this design are available in market easily|
+|| Attractive|4|Design is attractive as it has a robotic arm|
+|| cost|-4|the cost is much high compared to Datum|
