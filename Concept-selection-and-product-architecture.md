@@ -76,3 +76,5 @@
 
 **Spatial interaction**: Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the subsystems
 
+## Functinal tree vs component heirarchy
+![fuctinal tree vs component heirarchy](https://user-images.githubusercontent.com/47129348/53550531-e5cda380-3b5c-11e9-96b0-963ecd2063a0.png)
