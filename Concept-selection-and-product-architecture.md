@@ -75,6 +75,9 @@
 **Data interaction**: Signals(tactile, acoustic, electrical, visual, etc.) that must be processed from one subsystem to the next.
 
 **Spatial interaction**: Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the subsystems
+## Clustering of subsystem
+![clustering sub systems](https://user-images.githubusercontent.com/47129348/53550636-304f2000-3b5d-11e9-9921-aababa54688d.png)
+
 
 ## Functinal tree vs component heirarchy
 ![fuctinal tree vs component heirarchy](https://user-images.githubusercontent.com/47129348/53550531-e5cda380-3b5c-11e9-96b0-963ecd2063a0.png)
