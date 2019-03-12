@@ -82,7 +82,7 @@
 |Energy interaction|1|1|
 |Data interaction|1|1|
 |Material Interaction|1|0|
-|Spatial interaction|0|1|
+|Spatial interaction|1|0|
 Explanation: The current is passed from Sub System 1 to 2 and 3 both for moving the conveyer belt and servo-motor. The data will be fed to the sensor by arduino of sensing the colour and movement of servo motor. The object to be sorted will be passed from Sub System 1 to 2. The objects move from Sub system 1 to 3 which are spatially connected via 2. 
 ## Sub System 2
 | | Sub System 1|Sub System 3|
@@ -90,7 +90,7 @@ Explanation: The current is passed from Sub System 1 to 2 and 3 both for moving 
 |Energy interaction|1|0|
 |Data interaction|1|0|
 |Material Interaction|0|1|
-|Spatial interaction|0|0|
+|Spatial interaction|1|1|
 Explanation: The energy is consumed in moving the conveyer belt which came from Sub System 1. The sensed colour is passed from Sub System 2 to 1. The product is passed from Sub System 2 to 3.
 ## Sub System 3
 | | Sub System 1|Sub System 2|
@@ -98,7 +98,7 @@ Explanation: The energy is consumed in moving the conveyer belt which came from 
 |Energy interaction|1|0|
 |Data interaction|1|0|
 |Material Interaction|0|1|
-|Spatial interaction|1|0|
+|Spatial interaction|0|1|
 Explanation: There is an interaction of energy between Sub System 1 and 3 which is used to move Servo-motor. The movement of Servo-motor at particular angle is decided by Sub System 1 so there is an interaction of data between these sub systems. The product is tranferred from sub system 2 to 3 so there is an interaction of material between these sub systems. The object move from sub system 1 to 3 which are spatially connected via 2.
 ## Clustering of subsystem
 ![clustering sub systems](https://user-images.githubusercontent.com/47129348/53550636-304f2000-3b5d-11e9-9921-aababa54688d.png)
