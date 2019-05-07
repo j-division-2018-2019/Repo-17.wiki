@@ -35,46 +35,76 @@ Explanation: The energy is consumed in moving the conveyer belt which came from 
 
 ## program
 
-#include <Servo.h>
+#include <Servo.h>   
+
 #define S0 8
+
 #define S1 9
+
 #define S2 10
+
 #define S3 11
+
 #define sensorOut 12
+
 Servo topServo;
 
 const int in_1=4;
+
 const int in_2=5;
+
 int frequency = 0;
+
 int color=0;
-void setup() {
+
+void setup() 
+{
   pinMode(S0, OUTPUT);
+
   pinMode(S1, OUTPUT);
+
   pinMode(S2, OUTPUT);
+
   pinMode(S3, OUTPUT);
+
   pinMode(sensorOut, INPUT);
   // Setting frequency-scaling to 20%
+
   digitalWrite(S0, HIGH);
+
   digitalWrite(S1, LOW);
   topServo.attach(7);
   pinMode(6,INPUT);
+
   pinMode(in_1,OUTPUT);
+
   pinMode(in_2,OUTPUT);
+
   Serial.begin(9600);
 }
 void loop() {
-  int IR;
-  IR=SENSE();
+  
+int IR;
+
+IR=SENSE();
+
   if(IR==0)
    {
           digitalWrite(in_1,LOW);
+
           digitalWrite(in_2,HIGH);
+
           delay(8000);
+
        color = readColor();
+
        delay(10);  
+
        switch (color) {
-         case 3:
-          delay1();
+ 
+        case 3:
+          
+        delay1();
           break;
          case 6:
           delay1();
@@ -88,6 +118,7 @@ void loop() {
   else
    {
        digitalWrite(in_1,HIGH);
+
        digitalWrite(in_2,HIGH);
    }
 }
@@ -114,51 +145,70 @@ Explanation: There is an interaction of energy between Sub System 1 and 3 which 
 int readColor() {
   // Setting red filtered photodiodes to be read
   digitalWrite(S2, LOW);
+
   digitalWrite(S3, LOW);
   // Reading the output frequency
   frequency = pulseIn(sensorOut, LOW);
+
   int R = frequency;
   // Printing the value on the serial monitor
   Serial.print("R= ");//printing name
+
   Serial.print(frequency);//printing RED color frequency
+
   Serial.print("  ");
+
   delay(50);
   // Setting Green filtered photodiodes to be read
   digitalWrite(S2, HIGH);
+
   digitalWrite(S3, HIGH);
   // Reading the output frequency
   frequency = pulseIn(sensorOut, LOW);
+
   int G = frequency;
   // Printing the value on the serial monitor
   Serial.print("G= ");//printing name
+
   Serial.print(frequency);//printing RED color frequency
+
   Serial.print("  ");
+
   delay(50);
   // Setting Blue filtered photodiodes to be read
   digitalWrite(S2, LOW);
+
   digitalWrite(S3, HIGH);
   // Reading the output frequency
   frequency = pulseIn(sensorOut, LOW);
+
   int B = frequency;
   // Printing the value on the serial monitor
   Serial.print("B= ");//printing name
+
   Serial.print(frequency);//printing RED color frequency
+
   Serial.println("  ");
+
   delay(50);
   
   if(G<=300){
+
     color = 3; // Green
   }
   
   
   if ( B<=200){
+
     color = 6; // Blue
   }
-  return color;  
+ 
+ return color;  
 }
 int SENSE()
 {
      int IR_state=digitalRead(6);
+
      return IR_state;
 }
 
