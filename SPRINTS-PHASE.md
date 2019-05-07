@@ -30,10 +30,11 @@ Explanation: The current is passed from Sub System 1 to 2 and 3 both for moving 
 |Data interaction|1|0|
 |Material Interaction|0|1|
 |Spatial interaction|1|1|
-
 Explanation: The energy is consumed in moving the conveyer belt which came from Sub System 1. The sensed colour is passed from Sub System 2 to 1. The product is passed from Sub System 2 to 3.
 
+
 ## program
+
 #include <Servo.h>
 #define S0 8
 #define S1 9
@@ -89,5 +90,15 @@ void loop() {
        digitalWrite(in_1,HIGH);
        digitalWrite(in_2,HIGH);
    }
-  
 }
+
+##SUB SYSTEM 3
+
+### SORTING
+ ### FABRICATION PLAN 
+|Part|Custom made or hand Crafted part|Type of material|Fabrication Process needed|Approx. time|
+|-|-|-|-|-|
+
+## INTERACTION DETAILS
+
+
