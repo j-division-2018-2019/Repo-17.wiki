@@ -29,3 +29,5 @@
 
 ## CIRCUIT DIAGRAM FOR ENTIRE SYSTEM
  ![Screenshot (1)](https://user-images.githubusercontent.com/47129348/57277111-154ede00-70c1-11e9-80c1-8c3588013d1d.png)
+
+## IMAGE OF ASSEMBLY
