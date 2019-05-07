@@ -100,5 +100,86 @@ void loop() {
 |-|-|-|-|-|
 
 ## INTERACTION DETAILS
+## Sub System 3
+| | Sub System 1|Sub System 2|
+|-|-|-|
+|Energy interaction|1|0|
+|Data interaction|1|0|
+|Material Interaction|0|1|
+|Spatial interaction|0|1|
 
+Explanation: There is an interaction of energy between Sub System 1 and 3 which is used to move Servo-motor. The movement of Servo-motor at particular angle is decided by Sub System 1 so there is an interaction of data between these sub systems. The product is tranferred from sub system 2 to 3 so there is an interaction of material between these sub systems. The object move from sub system 1 to 3 which are spatially connected via 2.
+
+## PROGRAM
+int readColor() {
+  // Setting red filtered photodiodes to be read
+  digitalWrite(S2, LOW);
+  digitalWrite(S3, LOW);
+  // Reading the output frequency
+  frequency = pulseIn(sensorOut, LOW);
+  int R = frequency;
+  // Printing the value on the serial monitor
+  Serial.print("R= ");//printing name
+  Serial.print(frequency);//printing RED color frequency
+  Serial.print("  ");
+  delay(50);
+  // Setting Green filtered photodiodes to be read
+  digitalWrite(S2, HIGH);
+  digitalWrite(S3, HIGH);
+  // Reading the output frequency
+  frequency = pulseIn(sensorOut, LOW);
+  int G = frequency;
+  // Printing the value on the serial monitor
+  Serial.print("G= ");//printing name
+  Serial.print(frequency);//printing RED color frequency
+  Serial.print("  ");
+  delay(50);
+  // Setting Blue filtered photodiodes to be read
+  digitalWrite(S2, LOW);
+  digitalWrite(S3, HIGH);
+  // Reading the output frequency
+  frequency = pulseIn(sensorOut, LOW);
+  int B = frequency;
+  // Printing the value on the serial monitor
+  Serial.print("B= ");//printing name
+  Serial.print(frequency);//printing RED color frequency
+  Serial.println("  ");
+  delay(50);
+  
+  if(G<=300){
+    color = 3; // Green
+  }
+  
+  
+  if ( B<=200){
+    color = 6; // Blue
+  }
+  return color;  
+}
+int SENSE()
+{
+     int IR_state=digitalRead(6);
+     return IR_state;
+}
+
+  # 3D MODEL OF COMBINED SYSTEMS
+
+
+
+## FUNCTIONALITY TESTING PLAN
+### SPRINT 1
+|Functions|Planned inputs for the function|Test procedure for checking function|Expected output|Actual output|Pass/Fail|
+|-|-|-|-|-|-|
+|Conveyor belt movement|Sensing of soap|DC motor will control the conveyor and soap will moved further|soap should reach below color sensor and from there to sorter|soap passing through color sensor and reaching sorter|PASS|
+
+
+### SPRINT 2
+|Functions|Planned inputs for the function|Test procedure for checking function|Expected output | Actual output|Pass/Fail|
+|-|-|-|-|-|-|
+|sorting |color sensing and seggregating based on shape|sorter will sort soap|color sensor should sense color and sorter(servo) should segregate accordingly |based on color sensed by sensor it is segrergating|PASS|
+
+ ### SPRINT 
+|Functions|Planned inputs for the function|Test procedure for checking function|Expected output | Actual output|Pass/Fail|
+|-|-|-|-|-|-|
+|Storing| Manual input of soaps and detection through ir sensor|Ir sensor will sense the object if it detects conveyor moves|It should sense soap and conveyor should rotate|It is sensing and conveyor is moving|PASS|
 
