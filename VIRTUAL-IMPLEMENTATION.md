@@ -42,10 +42,11 @@
 
 ## FLOW CHART
 ### SUBSYSTEM 1
+
 ### Subsystems 2&3
     
 ![Screenshot (3)](https://user-images.githubusercontent.com/47129348/57276753-24815c00-70c0-11e9-936a-55366e48929c.png)
 
 ## CIRCUIT DIAGRAM
-
 ![Screenshot (1)](https://user-images.githubusercontent.com/47129348/57277111-154ede00-70c1-11e9-80c1-8c3588013d1d.png)
+
