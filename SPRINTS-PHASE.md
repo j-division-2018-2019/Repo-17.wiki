@@ -81,3 +81,11 @@ void loop() {
 |-|-|-|-|-|
 
 ## INTERACTION DETAILS
+## Sub System 2
+| | Sub System 1|Sub System 3|
+|-|-|-|
+|Energy interaction|1|0|
+|Data interaction|1|0|
+|Material Interaction|0|1|
+|Spatial interaction|1|1|
+Explanation: The energy is consumed in moving the conveyer belt which came from Sub System 1. The sensed colour is passed from Sub System 2 to 1. The product is passed from Sub System 2 to 3.
