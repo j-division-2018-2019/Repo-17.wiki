@@ -1,4 +1,4 @@
-# VIRTUAL IMPLEMENTATION
+### # VIRTUAL IMPLEMENTATION
 ## SUBSYSTEMS
 1.Storing
  
@@ -46,4 +46,5 @@
     
 ![Screenshot (3)](https://user-images.githubusercontent.com/47129348/57276753-24815c00-70c0-11e9-936a-55366e48929c.png)
 
+## CIRCUIT DIAGRAM
 
