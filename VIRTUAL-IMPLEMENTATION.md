@@ -40,3 +40,7 @@
 |6|Container|Plastic or acrylic sheet|6|---|
 |7|Jumper Wires|Cu wire with plastic coating|Good quality and high conductivity wires|10|---|
 
+## FLOW CHART
+### SUBSYSTEM 1
+### Subsystems 2&3
+    
