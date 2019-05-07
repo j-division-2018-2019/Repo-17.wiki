@@ -25,3 +25,6 @@
 |19|Container|Plastic or acrylic sheet|6|---|
 |20|Jumper Wires|Cu wire with plastic coating|Good quality and high conductivity wires|10|---|
 
+## FLOW CHART FOR ENTIRE SYSTEM
+
+## CIRCUIT DIAGRAM FOR ENTIRE SYSTEM
