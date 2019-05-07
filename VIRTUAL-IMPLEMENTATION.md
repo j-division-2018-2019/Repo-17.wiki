@@ -44,4 +44,4 @@
 ### SUBSYSTEM 1
 ### Subsystems 2&3
     
-[Screenshot (3)](https://user-images.githubusercontent.com/47129348/57276304-c6a04480-70be-11e9-91a5-010f5642eed8.png)
+
