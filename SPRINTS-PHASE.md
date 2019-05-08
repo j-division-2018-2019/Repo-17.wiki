@@ -4,7 +4,7 @@
 ### FABRICATION PLAN
  |Part|Custom made or hand Crafted part|Type of material|Fabrication Process needed|Approx. time|
 |-|-|-|-|-|
-
+|Storing Unit|Hand crafted|foam Sheet|cutting and drilling|1 day|
 
 ### Interaction Chart
 ## Sub System 1
@@ -21,6 +21,7 @@ Explanation: The current is passed from Sub System 1 to 2 and 3 both for moving 
 ### FABRICATION PLAN 
 |Part|Custom made or hand Crafted part|Type of material|Fabrication Process needed|Approx. time|
 |-|-|-|-|-|
+|Conveyor|custom made|Acrylic sheet|laser cutting|1/2 day|
 
 ## INTERACTION DETAILS
 ## Sub System 2
@@ -129,6 +130,7 @@ IR=SENSE();
  ### FABRICATION PLAN 
 |Part|Custom made or hand Crafted part|Type of material|Fabrication Process needed|Approx. time|
 |-|-|-|-|-|
+|sorter|hand crafted|acrylic sheet|moulding and cutting|1 day|
 
 ## INTERACTION DETAILS
 ## Sub System 3
