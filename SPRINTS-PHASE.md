@@ -146,14 +146,17 @@ Explanation: There is an interaction of energy between Sub System 1 and 3 which 
 ## PROGRAM
 int readColor() {
   // Setting red filtered photodiodes to be read
+
   digitalWrite(S2, LOW);
 
   digitalWrite(S3, LOW);
   // Reading the output frequency
+
   frequency = pulseIn(sensorOut, LOW);
 
   int R = frequency;
   // Printing the value on the serial monitor
+
   Serial.print("R= ");//printing name
 
   Serial.print(frequency);//printing RED color frequency
@@ -162,14 +165,17 @@ int readColor() {
 
   delay(50);
   // Setting Green filtered photodiodes to be read
+
   digitalWrite(S2, HIGH);
 
   digitalWrite(S3, HIGH);
   // Reading the output frequency
+
   frequency = pulseIn(sensorOut, LOW);
 
   int G = frequency;
   // Printing the value on the serial monitor
+
   Serial.print("G= ");//printing name
 
   Serial.print(frequency);//printing RED color frequency
@@ -178,14 +184,17 @@ int readColor() {
 
   delay(50);
   // Setting Blue filtered photodiodes to be read
+
   digitalWrite(S2, LOW);
 
   digitalWrite(S3, HIGH);
   // Reading the output frequency
+
   frequency = pulseIn(sensorOut, LOW);
 
   int B = frequency;
   // Printing the value on the serial monitor
+
   Serial.print("B= ");//printing name
 
   Serial.print(frequency);//printing RED color frequency
