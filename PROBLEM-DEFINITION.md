@@ -88,4 +88,4 @@ To build a sorting machine such a way that it should be of less cost,it should w
  
 ## 1.3 Functions
  
-To build a sorting machine such a way that it should be of less cost,it should work on battery,its efficiency must be average,it should sort objects based on colors.the Machines weight should not exceed 5 Kg,the machines design surface area must be 4 * 6 ft pattern, the height should not exceed 2 * 1/2 , It must rotate in 360 degree , It should hold 250 grams of Weight . the machine able to separate according to the colours, it must be able to work manually or Automatically.
+To build a sorting machine such a way that it should be of less cost,it should work on battery,its efficiency must be average,it should sort objects based on colors.the Machines weight should not exceed 5 Kg,the machines design surface area must be 4 * 6 ft pattern, the height should not exceed 2 * 1/2 , It must rotate in 50 degree , It should hold 250 grams of Weight . the machine able to separate according to the colours, it must be able to work manually or Automatically.
