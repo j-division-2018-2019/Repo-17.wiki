@@ -26,6 +26,7 @@
 |20|Jumper Wires|Cu wire with plastic coating|Good quality and high conductivity wires|10|---|
 
 ## FLOW CHART FOR ENTIRE SYSTEM
+![integrated](https://user-images.githubusercontent.com/47129348/57355451-b1ddb280-718b-11e9-8b19-8f7c90964260.png)
 
 ## CIRCUIT DIAGRAM FOR ENTIRE SYSTEM
  ![Screenshot (48)](https://user-images.githubusercontent.com/47129348/57350640-86070080-717c-11e9-92c0-07471bdd2245.png)
