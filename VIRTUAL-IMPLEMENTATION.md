@@ -41,7 +41,9 @@
 |7|Jumper Wires|Cu wire with plastic coating|Good quality and high conductivity wires|10|---|
 
 ## FLOW CHART
-### SUBSYSTEM 1
+### SUBSYSTEM 1&2
+![1 2](https://user-images.githubusercontent.com/47129348/57353526-65dc3f00-7186-11e9-84a8-a14c37746436.png)
+
 
 ### Subsystems 2&3
     
