@@ -28,6 +28,6 @@
 ## FLOW CHART FOR ENTIRE SYSTEM
 
 ## CIRCUIT DIAGRAM FOR ENTIRE SYSTEM
- ![Screenshot (1)](https://user-images.githubusercontent.com/47129348/57277111-154ede00-70c1-11e9-80c1-8c3588013d1d.png)
+ ![Screenshot (48)](https://user-images.githubusercontent.com/47129348/57350640-86070080-717c-11e9-92c0-07471bdd2245.png)
 
 ## IMAGE OF ASSEMBLY
