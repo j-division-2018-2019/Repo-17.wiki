@@ -31,3 +31,4 @@
  ![Screenshot (48)](https://user-images.githubusercontent.com/47129348/57350640-86070080-717c-11e9-92c0-07471bdd2245.png)
 
 ## IMAGE OF ASSEMBLY
+![20190508_105248](https://user-images.githubusercontent.com/47129348/57351889-23fcca00-7181-11e9-8060-3af634470382.jpg)
